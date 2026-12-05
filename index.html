@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Launch | We help you launch new products</title>
+<meta name="description" content="Product Launch plans, runs and supports new product launches, from positioning to launch day and the weeks after.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#101935; --paper:#f6f8fd; --mist:#e6ebfa; --cobalt:#2545f5; --sun:#ffc93c; --muted:#4a5578; --card:#ffffff;
+  --display:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--ink:#eef1ff;--paper:#0d1330;--mist:#1a2350;--cobalt:#8fa3ff;--muted:#a9b3d9;--card:#141c40}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+h1,h2,h3{font-family:var(--display);line-height:1.05;margin:0}
+h1{font-size:clamp(2.6rem,7vw,5rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:800;letter-spacing:-.02em}
+h3{font-size:1.3rem;font-weight:500}
+header{padding:1.1rem 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{font-family:var(--display);font-weight:800;font-size:1.25rem;text-decoration:none}
+nav a{margin-left:1.4rem;text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--cobalt);color:#fff;padding:.85rem 1.4rem;border-radius:.5rem;text-decoration:none;font-weight:500;border:0;cursor:pointer;font:inherit}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{color:#0d1330}}
+.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.hero{padding:3.5rem 0 4rem}
+.hero p.lead{max-width:34rem;color:var(--muted);font-size:1.2rem;margin:1.4rem 0 0}
+.planner{margin-top:2.5rem;background:var(--card);border:2px solid var(--ink);border-radius:.75rem;padding:1.4rem}
+.planner label{font-weight:500;display:block;margin-bottom:.5rem}
+.planner input{font:inherit;padding:.65rem .8rem;border:2px solid var(--ink);border-radius:.4rem;background:var(--paper);color:var(--ink)}
+.track{list-style:none;margin:1.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem}
+.track li{border-top:6px solid var(--mist);padding-top:.7rem}
+.track li.zero{border-top-color:var(--sun)}
+.track b{font-family:var(--display);font-size:1.5rem;display:block}
+.track span{display:block;font-weight:500}
+.track time{color:var(--muted);font-size:.95rem}
+section{padding:4.5rem 0}
+.alt{background:var(--mist)}
+.intro{max-width:36rem;color:var(--muted);margin:.8rem 0 2.2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2rem 2.5rem}
+.grid p{color:var(--muted);margin:.4rem 0 0}
+.grid h3{border-left:5px solid var(--cobalt);padding-left:.7rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;max-width:44rem}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3rem 1fr;gap:1rem;padding:1.1rem 0;border-top:1px solid var(--muted)}
+.steps li::before{content:counter(s);font-family:var(--display);font-weight:800;font-size:1.8rem;color:var(--cobalt)}
+.steps p{margin:.2rem 0 0;color:var(--muted)}
+.contact{max-width:34rem}
+.contact form{display:grid;gap:1rem;margin-top:1.5rem}
+.contact input,.contact textarea{font:inherit;width:100%;padding:.75rem;border:2px solid var(--ink);border-radius:.4rem;background:var(--card);color:var(--ink)}
+footer{padding:2rem 0;color:var(--muted);font-size:.95rem}
+@media (max-width:720px){
+  .track{grid-template-columns:1fr}
+  nav a:not(.btn){display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Product Launch</a>
+    <nav><a href="#services">Services</a><a href="#process">How we work</a><a class="btn" href="#contact">Talk to us</a></nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Launch day should be the easy part.</h1>
+    <p class="lead">We plan, run and support new product launches, so your product reaches the right people on the day you choose and keeps growing after.</p>
+
+    <div class="planner" aria-live="polite">
+      <label for="launch">Pick your launch day and see your plan</label>
+      <input type="date" id="launch">
+      <ol class="track" id="track"></ol>
+    </div>
+  </div>
+</div>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="intro">Hire us for the whole launch or for the part where you need help.</p>
+    <div class="grid">
+      <div><h3>Positioning and messaging</h3><p>We work out who your product is for, why they should care, and how to say it in one clear sentence.</p></div>
+      <div><h3>Launch planning</h3><p>A dated plan with owners for every task, from website and pricing to press and partner outreach.</p></div>
+      <div><h3>Audience building</h3><p>A waitlist, early testers and a community that is already interested before you go live.</p></div>
+      <div><h3>Launch-day support</h3><p>We stay with your team on the day to publish, answer questions and fix problems fast.</p></div>
+      <div><h3>After-launch support</h3><p>We review the results, gather feedback and help you decide what to improve in the first 30 days.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <h2>How we work</h2>
+    <p class="intro">Every launch follows the same four steps.</p>
+    <ol class="steps">
+      <li><div><h3>Discovery call</h3><p>We learn about your product, your customers and your target date.</p></div></li>
+      <li><div><h3>Launch plan</h3><p>You get a written plan with dates, tasks and who is responsible.</p></div></li>
+      <li><div><h3>Build and prepare</h3><p>We create the messaging, assets and audience while you finish the product.</p></div></li>
+      <li><div><h3>Launch and learn</h3><p>We launch together, then review what worked and what to do next.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="alt">
+  <div class="wrap contact">
+    <h2>Tell us what you’re launching</h2>
+    <p class="intro">Send a few details and we’ll reply within two working days.</p>
+    <form id="form">
+      <div><label for="name">Your name</label><input id="name" required></div>
+      <div><label for="email">Email</label><input id="email" type="email" required></div>
+      <div><label for="msg">About your product and launch date</label><textarea id="msg" rows="4" required></textarea></div>
+      <button class="btn" type="submit">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Product Launch. All rights reserved.</div></footer>
+
+<script>
+(function(){
+  var phases = [
+    {d:-60, n:"Positioning locked"},
+    {d:-30, n:"Messaging and site ready"},
+    {d:-14, n:"Press and partners briefed"},
+    {d:0,   n:"Launch day"},
+    {d:30,  n:"Results review"}
+  ];
+  var input = document.getElementById("launch");
+  var track = document.getElementById("track");
+  var fmt = new Intl.DateTimeFormat(undefined,{day:"numeric",month:"short",year:"numeric"});
+
+  function label(d){return d===0?"Day 0":(d<0?"T–"+Math.abs(d):"T+"+d);}
+  function render(){
+    var base = input.value ? new Date(input.value+"T00:00:00") : null;
+    track.innerHTML = phases.map(function(p){
+      var date = "Choose a date";
+      if(base){var x=new Date(base);x.setDate(x.getDate()+p.d);date=fmt.format(x);}
+      return '<li class="'+(p.d===0?"zero":"")+'"><b>'+label(p.d)+'</b><span>'+p.n+'</span><time>'+date+'</time></li>';
+    }).join("");
+  }
+  var def = new Date(); def.setDate(def.getDate()+90);
+  input.value = def.toISOString().slice(0,10);
+  input.addEventListener("input",render);
+  render();
+
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  var form=document.getElementById("form"), status=document.getElementById("status");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var btn=form.querySelector("button"); btn.disabled=true; status.textContent="Sending…";
+    fetch("/api/contact",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+      name:document.getElementById("name").value,
+      email:document.getElementById("email").value,
+      message:document.getElementById("msg").value
+    })}).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});})
+    .then(function(x){
+      if(x.ok){status.textContent="Message sent. We’ll reply within two working days.";form.reset();}
+      else{status.textContent=x.d.error||"Something went wrong. Please try again.";}
+    }).catch(function(){status.textContent="Could not reach the server. Please try again.";})
+    .finally(function(){btn.disabled=false;});
+  });
+})();
+</script>
+</body>
+</html>
